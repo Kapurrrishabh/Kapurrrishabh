@@ -1,10 +1,42 @@
-![logo](https://github.com/Kapurrrishabh/Kapurrrishabh/blob/main/Rishabh%20Kapur.png)
-<h1 align="center">Hi 👋, I'm Rishabh Kapur</h1>
-<h3 align="center">A passionate FrontEnd developer with growing skills in AI/ML from India</h3>
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=2000&pause=1000&color=4EFDED&center=true&width=500&lines=Hi+I'm+Rishabh+Kapur;Tech+Head+%40+Robotics+Hub;Passionate+ML+%26+Web+Developer" />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kapurrrishabh&label=Profile%20views&color=0e75b6&style=flat" alt="kapurrrishabh" /> </p>
+  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-f29227069337.gif" width="120" />
+  
+  # <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="35" /> Rishabh Kapur
+  
+  <p>
+    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=500&color=F74C4C&center=true&width=435&lines=Machine+Learning+Developer;Full+Stack+Enthusiast;Tech+Head+Robotics+Hub;STC+Member" alt="Typing SVG" /></a>
+  </p>
+  
+  <a href="https://www.linkedin.com/in/rishabh-kapur">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/kapurrrishabh">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:kapur.rishabh13102003@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</div>
 
-- 🌱 I’m currently learning **React.js,Vite,Node.js**
+<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+
+## <img src="https://user-images.githubusercontent.com/74038190/216124356-9c152f5b-554d-400c-a2f3-80e5e7d86b51.png" width="30" /> About Me
+
+```python
+class RishabhKapur:
+    location = "Madhya Pradesh, India 🇮🇳"
+    education = "Jaypee Institute of Information Technology (2022–2026)"
+    role = "Tech Head, Robotics Hub"
+    focus = "Full-stack Web Development & Machine Learning"
+    passions = ["Aeromodelling", "AI/ML", "Problem Solving", "Robotics"]
+
+    def greet(self):
+        return "Thanks for visiting my profile! Let's innovate and build together!"
+```
+
+- 🌱 I’m currently learning **NLP,Deep Learning,Flask**
 
 - 📫 How to reach me **Kapur.rishabh13102003@gmail.com**
 
