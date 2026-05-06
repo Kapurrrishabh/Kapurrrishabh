@@ -1,27 +1,136 @@
-![logo](https://github.com/Kapurrrishabh/Kapurrrishabh/blob/main/Rishabh%20Kapur.png)
-<h1 align="center">Hi 👋, I'm Rishabh Kapur</h1>
-<h3 align="center">A passionate FrontEnd developer with growing skills in AI/ML from India</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kapurrrishabh&label=Profile%20views&color=0e75b6&style=flat" alt="kapurrrishabh" /> </p>
+<!-- BANNER / HEADER -->
+<a href="https://github.com/Kapurrrishabh">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e1a,50:0d1f3c,100:00c8ff&height=200&section=header&text=Rishabh%20Kapur&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%2FML%20Engineer&descAlignY=58&descColor=7aaed0&animation=fadeIn" alt="Header" width="100%" />
+</a>
 
-- 🌱 I’m currently learning **React.js,Vite,Node.js**
+<!-- TYPING ANIMATION -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=800&color=00C8FF&center=true&vCenter=true&width=520&lines=Building+AI-powered+products+%F0%9F%A4%96;Quantamental+Finance+Systems+%F0%9F%93%88;Full-Stack+%2B+Machine+Learning+%F0%9F%9A%80;NLP+%7C+LLMs+%7C+Deep+Learning+%F0%9F%A7%A0;Open+Source+Contributor+%F0%9F%8C%8D" alt="Typing SVG" />
+</a>
 
-- 📫 How to reach me **Kapur.rishabh13102003@gmail.com**
+<br/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/711256280" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="711256280" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/kapurrishabh13" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="kapurrishabh13" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/kapurrishabh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="kapurrishabh" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/kapurrishab4n70" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="kapurrishab4n70" height="30" width="40" /></a>
-</p>
+<!-- STATUS BADGES -->
+![Profile Views](https://komarev.com/ghpvc/?username=Kapurrrishabh&color=00c8ff&style=flat-square&label=Profile+Views)
+[![GitHub followers](https://img.shields.io/github/followers/Kapurrrishabh?style=flat-square&color=00c8ff&labelColor=0d1f3c&label=Followers)](https://github.com/Kapurrrishabh)
+[![Open to Work](https://img.shields.io/badge/Open%20to-Opportunities-00c864?style=flat-square&labelColor=0d1f3c)](mailto:kapur.rishabh13102003@gmail.com)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kapurrrishabh&show_icons=true&locale=en&layout=compact" alt="kapurrrishabh" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kapurrrishabh&show_icons=true&locale=en" alt="kapurrrishabh" /></p>
+## 🧑‍💻 About Me
 
+```json
+{
+  "name": "Rishabh Kapur",
+  "role": "Full Stack Developer | AI/ML Engineer",
+  "location": "Delhi, India 🇮🇳",
+  "email": "kapur.rishabh13102003@gmail.com",
+  "experience": [
+    "Web Development Intern @ DRDO (SSPL)",
+    "Technical Head @ Robotics Hub"
+  ],
+  "currently_learning": ["TensorFlow", "LangChain"],
+  "focus": ["Quant Finance", "NLP", "LLMs", "Automation"],
+  "goals": [
+    "Master AI Engineering & System Design",
+    "Build impactful AI products at scale",
+    "Contribute meaningfully to Open Source",
+    "Grow as a Software & ML Engineer"
+  ]
+}
+```
 
+---
 
+## 🚀 Currently Building
+
+| Project | Description |
+|---|---|
+| 📈 **AI Quantamental Stock Analysis** | AI-powered system combining quantitative & fundamental signals for smarter investing |
+| 🤖 **LLM-based Applications** | Deep learning and large language model powered tools & workflows |
+| 🌐 **Full-Stack Web Platforms** | React & Flask applications solving real-world problems |
+| ⚙️ **Automation & Smart Systems** | Intelligent tools, pipelines, and embedded integrations |
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-0d1f3c?style=flat-square&logo=python&logoColor=3776AB)
+![C++](https://img.shields.io/badge/C++-0d1f3c?style=flat-square&logo=cplusplus&logoColor=00599C)
+![HTML5](https://img.shields.io/badge/HTML5-0d1f3c?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0d1f3c?style=flat-square&logo=css3&logoColor=1572B6)
+![PHP](https://img.shields.io/badge/PHP-0d1f3c?style=flat-square&logo=php&logoColor=777BB4)
+
+**Frameworks & Tools**
+
+![Flask](https://img.shields.io/badge/Flask-0d1f3c?style=flat-square&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0d1f3c?style=flat-square&logo=fastapi&logoColor=009688)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-0d1f3c?style=flat-square&logo=bootstrap&logoColor=7952B3)
+![jQuery](https://img.shields.io/badge/jQuery-0d1f3c?style=flat-square&logo=jquery&logoColor=0769AD)
+![Git](https://img.shields.io/badge/Git-0d1f3c?style=flat-square&logo=git&logoColor=F05032)
+![Docker](https://img.shields.io/badge/Docker-0d1f3c?style=flat-square&logo=docker&logoColor=2496ED)
+![AWS](https://img.shields.io/badge/AWS-0d1f3c?style=flat-square&logo=amazon-aws&logoColor=FF9900)
+![Firebase](https://img.shields.io/badge/Firebase-0d1f3c?style=flat-square&logo=firebase&logoColor=FFCA28)
+![MySQL](https://img.shields.io/badge/MySQL-0d1f3c?style=flat-square&logo=mysql&logoColor=4479A1)
+![VS Code](https://img.shields.io/badge/VS%20Code-0d1f3c?style=flat-square&logo=visual-studio-code&logoColor=007ACC)
+![Arduino](https://img.shields.io/badge/Arduino-0d1f3c?style=flat-square&logo=arduino&logoColor=00979D)
+
+**AI / ML**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-0d1f3c?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1f3c?style=flat-square&logo=tensorflow&logoColor=FF6F00)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-0d1f3c?style=flat-square&logo=huggingface&logoColor=FFD21E)
+![LangChain](https://img.shields.io/badge/LangChain-0d1f3c?style=flat-square&logo=chainlink&logoColor=375BD2)
+![Photoshop](https://img.shields.io/badge/Photoshop-0d1f3c?style=flat-square&logo=adobe-photoshop&logoColor=31A8FF)
+
+---
+
+## 💡 Interests
+
+`Artificial Intelligence` • `Machine Learning` • `MLOps` • `Quant Finance` • `NLP` • `Web Development` • `Robotics` • `Embedded Systems` • `Aeromodelling`
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<a href="https://github.com/Kapurrrishabh">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kapurrrishabh&show_icons=true&count_private=true&title_color=00c8ff&text_color=c9d1e0&icon_color=00c8ff&bg_color=080c18&hide_border=true" alt="Rishabh's GitHub Stats" />
+</a>
+<a href="https://github.com/Kapurrrishabh">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kapurrrishabh&langs_count=8&title_color=00c8ff&text_color=c9d1e0&icon_color=00c8ff&bg_color=080c18&hide_border=true&layout=compact&custom_title=Top%20Languages" alt="Top Languages" />
+</a>
+
+<br/>
+
+<a href="https://github.com/Kapurrrishabh">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kapurrrishabh&stroke=c9d1e0&background=080c18&ring=00c8ff&fire=00c8ff&currStreakNum=ffffff&currStreakLabel=00c8ff&sideNums=c9d1e0&sideLabels=7a9abf&dates=7a9abf&hide_border=true" alt="GitHub Streak" />
+</a>
+
+</div>
+
+---
+
+## 🔗 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Kapurrrishabh-0d1f3c?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1f3c&color=00c8ff)](https://github.com/Kapurrrishabh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rishabhkapur-0d1f3c?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1f3c&color=0077b5)](https://linkedin.com/in/rishabhkapur)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-0d1f3c?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1f3c&color=EA4335)](mailto:kapur.rishabh13102003@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c8ff,100:0a0e1a&height=80&section=footer" width="100%" />
+  <sub>⚡ Turning code into impact — one commit at a time · Delhi, India 🇮🇳</sub>
+</div>
