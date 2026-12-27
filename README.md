@@ -123,7 +123,7 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Kapurrrishabh-0d1f3c?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1f3c&color=00c8ff)](https://github.com/Kapurrrishabh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rishabhkapur-0d1f3c?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1f3c&color=0077b5)](https://linkedin.com/in/rishabhkapur)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rishabh--kapur-0d1f3c?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1f3c&color=0077b5)](https://www.linkedin.com/in/rishabh-kapur/)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-0d1f3c?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1f3c&color=EA4335)](mailto:kapur.rishabh13102003@gmail.com)
 
 </div>
